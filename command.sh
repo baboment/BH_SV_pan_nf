@@ -1,0 +1,11 @@
+nextflow run main.nf -profile raptor \
+  --fastq_dir /common/db/human_ref/Dai_pop/1000G_phase3_dai/ont/1KG_ONT_OUT/fastq_merged \
+  --truth_dir /common/db/human_ref/Dai_pop/1000G_phase3_dai/ont/1KG_ONT_OUT/truth_vcf \
+  --samples   /common/db/human_ref/Dai_pop/1000G_phase3_dai/ont/1KG_ONT_OUT/samples2.txt \
+  --gbz       /project/o240001_SBUFF67/Biohack_2025/reference/graph/cpc/CPC_HPRC_reconstruct_GRCh38ref_T2Tplus_CN1plus.full.gbz \
+  --dist      /project/o240001_SBUFF67/Biohack_2025/reference/graph/cpc/CPC_HPRC_reconstruct_GRCh38ref_T2Tplus_CN1plus.full.dist \
+  --min       /project/o240001_SBUFF67/Biohack_2025/reference/graph/cpc/CPC_HPRC_reconstruct_GRCh38ref_T2Tplus_CN1plus.full.min \
+  --ref_paths /project/o240001_SBUFF67/Biohack_2025/reference/graph/cpc/CPC_HPRC_reconstruct_GRCh38ref_T2Tplus_CN1plus.full.dict \
+  --ref_fa    /project/o240001_SBUFF67/Biohack_2025/reference/graph/cpc/CPC_HPRC_reconstruct_GRCh38ref_T2Tplus_CN1plus.full.fa \
+  --linear_ref_fa /project/o240001_SBUFF67/Biohack_2025/reference/graph/cpc/CPC_HPRC_reconstruct_GRCh38ref_T2Tplus_CN1plus.full.fa \
+  --outdir    /common/db/human_ref/Dai_pop/1000G_phase3_dai/ont/1KG_ONT_OUT/graphSV_out
