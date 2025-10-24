@@ -1,4 +1,4 @@
-# Graph vs Linear SV Calling for ONT (GPU) — Nextflow Pipeline
+# Graph vs Linear SV Calling for ONT (GPU) — Nextflow Pipeline (Marauder’s Graph)
 
 This repository contains a **GPU‑accelerated Nextflow pipeline** that compares **graph-based** read mapping (VG **giraffe**) against **linear** mapping (minimap2) for Oxford Nanopore (ONT) long reads, then performs **structural variant (SV)** calling with **Sniffles2**, and (optionally) evaluates results with **Truvari** against per‑sample truth sets.
 
